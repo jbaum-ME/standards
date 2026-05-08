@@ -1,0 +1,13 @@
+{
+  "name": "ela-deviation-analysis",
+  "version": "1.0.0",
+  "description": "ELA standards deviation analysis web app — static page + Claude API serverless function",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  }
+}
